@@ -36,6 +36,7 @@ Animate and Render the Scene – Use AnimationMixer to animate the model and ren
 ## PROGRAM:
 
 Name: Vasanth P
+
 Register number: 21222430295
 
 ```
